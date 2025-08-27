@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\build\CMakeFiles\f242e3f18b75aa08a31ed05cc2b6c080\uninstall.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\build\CMakeFiles\uninstall" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EF716293-92E0-3142-A640-D1E37191CBBF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

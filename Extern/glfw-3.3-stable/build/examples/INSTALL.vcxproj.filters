@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\build\CMakeFiles\55ec9fdf74d015d6a7dc5ad92a42f54a\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EF716293-92E0-3142-A640-D1E37191CBBF}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

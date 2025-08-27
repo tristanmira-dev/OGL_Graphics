@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\build\CMakeFiles\18a2e097c2c529c7037b5778bbe69dca\update_mappings.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\src\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\src\mappings.h.in">
+      <Filter>Header Files</Filter>
+    </None>
+    <None Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\CMake\GenerateMappings.cmake" />
+    <None Include="C:\Users\trist\source\repos\OGL3D\glfw-3.3-stable\build\src\CMakeFiles\update_mappings" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{EF716293-92E0-3142-A640-D1E37191CBBF}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{2C3815F8-8AEF-3AC4-8054-A0ED9631BCB6}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

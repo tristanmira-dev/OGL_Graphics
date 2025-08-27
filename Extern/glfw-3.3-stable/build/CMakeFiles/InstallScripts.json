@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/trist/source/repos/OGL3D/glfw-3.3-stable/build/cmake_install.cmake",
+		"C:/Users/trist/source/repos/OGL3D/glfw-3.3-stable/build/src/cmake_install.cmake",
+		"C:/Users/trist/source/repos/OGL3D/glfw-3.3-stable/build/examples/cmake_install.cmake",
+		"C:/Users/trist/source/repos/OGL3D/glfw-3.3-stable/build/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
